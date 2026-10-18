@@ -32,7 +32,13 @@ yt-dlp -t mp3 url --cookies-from-browser firefox
 To download a whole playlist:
 
 ```bash
-yt-dlp -o yt-dlp -o %(playlist_index)s - %(title)s.%(ext)s https://music.youtube.com/playlist?list=PLE8333C6A8D37F371 --cookies-from-browser firefox
+yt-dlp -o %(playlist_index)s - %(title)s.%(ext)s https://music.youtube.com/playlist?list=PLE8333C6A8D37F371 --cookies-from-browser firefox
+```
+
+Or to specify format:
+
+```bash
+yt-dlp -x --audio-format vorbis -o %(playlist_index)s - %(title)s.%(ext)s https://music.youtube.com/playlist?list=PLE8333C6A8D37F371 --cookies-from-browser firefox
 ```
 
 To crop audio from a longer video, use [ffmpeg][]:

@@ -20,12 +20,12 @@ Caption:
     * Opponent may then declare, where appropriate
 - Play for tricks (must follow suit, no trumps, winner of trick leads to next)
 - Six deals in total[^partie], alternating dealer
-- Highest score wins, then there’s a bit of numberwang
+- Highest score wins, then there’s a bit of [numberwang](#end)
 
 
 # Play
 
-- Non-dealer can discard up to five (min. 1) then replace from talon
+- Non-dealer must discard[^discard] from 1 to 5 cards then replace from talon
     * Can choose to privately look at any remaining cards that could have taken (i.e. up to four)
 - Opponent can then discard up to the number of cards remaining in talon then replace from talon, but does not have to discard any
     * Can choose to reveal any remaining cards to both players after non-dealer has led
@@ -37,9 +37,11 @@ Caption:
 
 # Scoring
 
+
 ## Carte Blanche
 
 A player whose hand does not contain any face cards may immediately declare *carte blanche*, which is worth 10 points.  This is proved by dealing all cards face up onto the table immediately before discarding.[^blank]
+
 
 ## Declaration
 
@@ -61,15 +63,17 @@ Scores for declared combinations are as follows:
 
 If each player holds a combination that is exactly equal, neither player scores for that category.
 
-If they score for them, players can score for multiple sequences or trios/quatorzes present in hand.  Players might not hold a combination in all categories, in which case their opponent may score if they hold a combination in the category in question.
+If successfully scoring for sequence or set, a player can score for multiple sequences or trios/quatorzes present in hand.  Players might not hold a combination in all categories, in which case their opponent may score if they hold a combination in the category in question.
 
 There is no obligation to declare combinations.
+
 
 ## Tricks
 
 Non-dealer scores 1 for leading to the first trick.  Players score 1 for winning a trick if they led, and 2 for winning a trick if they did not.[^tricks]  The winner of the final trick also scores an additional 1 point.
 
 Winning the majority of tricks (7-11) scores a bonus 10 points, and winning all 12 scores 40.[^capot]  (These points do not count towards *pique*.)
+
 
 ## Repique and Pique
 
@@ -86,11 +90,10 @@ Pique
 
 # End
 
-Here comes numberwang.
-
 The game ends after all six hands are played.  At this point, if both players have over 100 points, the one with the larger total scores 100 plus the *difference between* the two scores.  Otherwise, if the player with the lower score has less than 100 points, the player with the larger total scores 100 plus the *total* of the two scores.
 
 If scores are equal after the six deals, then another two are played.  If still equal, the game is a tie.
+
 
 # External
 
@@ -101,6 +104,7 @@ If scores are equal after the six deals, then another two are played.  If still 
 
 [^declaring]: A player might not hold combinations in all categories.
 [^partie]: The six deals are referred to as a *partie*.
+[^discard]: Cards are discarded face-down.  Players may look at their discarded cards at any time.
 [^blank]: If non-dealer has *carte blanche*, before revealing their cards they must announce how many cards they intend to discard.  Their opponent must then set aside their cards to be discarded before non-dealer's cards are revealed.
 [^tricks]: There appears to be some variation between sources in terms of how exactly to score for tricks.  Some sources say 1 point is scored every time a player *leads* to a trick, but others state that the point is only scored if the player *wins* the trick to which they led.  Similarly, there seems to be variation as to whether a player scores 1 or 2 points for winning a trick to which their opponent led.
 [^capot]: Winning all twelve available tricks is referred to as *capot*.
