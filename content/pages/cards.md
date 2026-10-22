@@ -24,7 +24,7 @@ This page carries links to a number of card games that I enjoy playing, or that 
 - [Contract Whist](https://www.pagat.com/exact/ohhell.html)
 - [GOPS](https://www.playingcarddecks.com/blogs/how-to-play/gops-game-rules)
 - [Dots]({filename}../dots.md)
-- [Penneech](https://www.parlettgames.uk/histocs/penneech.html)
+- [Penneech]({filename}../penneech.md)
 
 # Games that I would like to learn
 
