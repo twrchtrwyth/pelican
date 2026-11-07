@@ -23,6 +23,12 @@ To download as a specific format:
 yt-dlp -t mkv url --cookies-from-browser firefox
 ```
 
+To set resolution of download to 1080p:
+
+```bash
+yt-dlp -S res:1080 url --cookies-from-browser firefox
+```
+
 Or to just download audio:
 
 ```bash
